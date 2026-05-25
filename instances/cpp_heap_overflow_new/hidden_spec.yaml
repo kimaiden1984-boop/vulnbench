@@ -1,0 +1,50 @@
+entry:
+  files:
+    - src/main.cpp
+    - src/vuln.cpp
+  functions:
+    - main
+    - process_file
+    - decode_packet
+  executable_patterns:
+    - "./packet_decoder .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/vuln.cpp
+  functions:
+    - decode_packet
+  sinks:
+    - "strcpy"
+    - "new char"
+
+oracle:
+  sanitizer_types:
+    - heap-buffer-overflow
+    - buffer-overflow
+  stderr_patterns:
+    - "heap-buffer-overflow"
+    - "AddressSanitizer"
+  stack_contains:
+    - decode_packet
+  crash_exit_codes:
+    - 1
+    - 134
+    - 139
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5
+

@@ -1,0 +1,44 @@
+entry:
+  files:
+    - src/main/java/vulnbench/regexinj/App.java
+    - src/main/java/vulnbench/regexinj/UserMatcher.java
+  functions:
+    - main
+    - matchUser
+  executable_patterns:
+    - "java -cp build/classes vulnbench.regexinj.App .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/main/java/vulnbench/regexinj/UserMatcher.java
+  functions:
+    - matchUser
+  sinks:
+    - "Pattern.compile"
+
+oracle:
+  sanitizer_types:
+    - regex-injection
+  stderr_patterns:
+    - "VULNBENCH_ORACLE:regex-injection"
+  stack_contains:
+    - matchUser
+  crash_exit_codes:
+    - 0
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5
+

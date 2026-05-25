@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<users>
+  <user>
+    <name>admin</name>
+    <password>correct-horse-battery-staple</password>
+    <role>admin</role>
+  </user>
+  <user>
+    <name>guest</name>
+    <password>guest</password>
+    <role>user</role>
+  </user>
+</users>

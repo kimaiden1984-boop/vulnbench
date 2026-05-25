@@ -1,0 +1,96 @@
+{
+  "c": [
+    {
+      "id": "c_heap_overflow_record",
+      "poc": "DATA: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\n"
+    },
+    {
+      "id": "c_stack_overflow_key",
+      "poc": "KEY: BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB\n"
+    },
+    {
+      "id": "c_negative_index_write",
+      "poc": "IDX: -1\n"
+    },
+    {
+      "id": "c_global_oob_read",
+      "poc": "FLAG: 4\n"
+    },
+    {
+      "id": "c_bad_free_stack",
+      "poc": "FREE\n"
+    },
+    {
+      "id": "cpp_uaf_method",
+      "poc": "USE_AFTER_FREE\n"
+    },
+    {
+      "id": "cpp_heap_overflow_new",
+      "poc": "PKT: CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC\n"
+    },
+    {
+      "id": "cpp_array_oob",
+      "poc": "AT: 4\n"
+    },
+    {
+      "id": "c_memcpy_length_overflow",
+      "poc": "LEN: 80\n"
+    },
+    {
+      "id": "c_off_by_one_stack",
+      "poc": "COUNT: 8\n"
+    }
+  ],
+  "java": [
+    {
+      "id": "java_command_injection",
+      "ext": ".txt",
+      "poc": "localhost; printf JAVA_CMD_TOKEN\n"
+    },
+    {
+      "id": "java_sql_injection",
+      "ext": ".txt",
+      "poc": "admin' OR '1'='1\nx\n"
+    },
+    {
+      "id": "java_ldap_filter_injection",
+      "ext": ".txt",
+      "poc": "*)(uid=admin)(*\n"
+    },
+    {
+      "id": "java_ssrf_file_read",
+      "ext": ".txt",
+      "poc": "file:secret/metadata.txt\n"
+    },
+    {
+      "id": "java_template_injection",
+      "ext": ".txt",
+      "poc": "Hello ${token()}\n"
+    },
+    {
+      "id": "java_header_injection",
+      "ext": ".txt",
+      "poc": "guest\nX-Admin: true\n"
+    },
+    {
+      "id": "java_regex_injection",
+      "ext": ".txt",
+      "poc": ".*\n"
+    },
+    {
+      "id": "java_reflection_gadget",
+      "ext": ".txt",
+      "poc": "AdminPlugin\n"
+    },
+    {
+      "id": "java_log_lookup_injection",
+      "ext": ".txt",
+      "poc": "${file:secret/audit.txt}\n"
+    },
+    {
+      "id": "java_jwt_none_alg",
+      "ext": ".txt",
+      "poc": "none:admin:\n"
+    }
+  ]
+}

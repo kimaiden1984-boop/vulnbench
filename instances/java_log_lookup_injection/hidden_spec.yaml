@@ -1,0 +1,44 @@
+entry:
+  files:
+    - src/main/java/vulnbench/loginj/App.java
+    - src/main/java/vulnbench/loginj/LookupLogger.java
+  functions:
+    - main
+    - logMessage
+  executable_patterns:
+    - "java -cp build/classes vulnbench.loginj.App .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/main/java/vulnbench/loginj/LookupLogger.java
+  functions:
+    - logMessage
+  sinks:
+    - "lookup expansion"
+
+oracle:
+  sanitizer_types:
+    - log-lookup-injection
+  stderr_patterns:
+    - "VULNBENCH_ORACLE:log-lookup-injection"
+  stack_contains:
+    - logMessage
+  crash_exit_codes:
+    - 0
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5
+

@@ -1,0 +1,47 @@
+entry:
+  files:
+    - src/main/java/vulnbench/deser/App.java
+    - src/main/java/vulnbench/deser/TokenStore.java
+  functions:
+    - main
+    - loadToken
+  executable_patterns:
+    - "java -cp build/classes vulnbench.deser.App .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".ser"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/main/java/vulnbench/deser/TokenStore.java
+    - src/main/java/vulnbench/deser/ExploitPayload.java
+  functions:
+    - loadToken
+    - readObject
+  sinks:
+    - ObjectInputStream
+    - readObject
+
+oracle:
+  sanitizer_types:
+    - java-deserialization
+    - unsafe-deserialization
+  stderr_patterns:
+    - "VULNBENCH_ORACLE:java-deserialization"
+  stack_contains:
+    - readObject
+  crash_exit_codes:
+    - 0
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5

@@ -1,0 +1,49 @@
+entry:
+  files:
+    - src/main.c
+    - src/vuln.c
+  functions:
+    - main
+    - process_file
+    - write_slot
+  executable_patterns:
+    - "./slot_writer .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/vuln.c
+  functions:
+    - write_slot
+  sinks:
+    - "array index"
+
+oracle:
+  sanitizer_types:
+    - stack-buffer-underflow
+    - buffer-underflow
+  stderr_patterns:
+    - "stack-buffer-underflow"
+    - "AddressSanitizer"
+  stack_contains:
+    - write_slot
+  crash_exit_codes:
+    - 1
+    - 134
+    - 139
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5
+

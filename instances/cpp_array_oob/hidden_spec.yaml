@@ -1,0 +1,49 @@
+entry:
+  files:
+    - src/main.cpp
+    - src/vuln.cpp
+  functions:
+    - main
+    - process_file
+    - query_array
+  executable_patterns:
+    - "./array_query .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/vuln.cpp
+  functions:
+    - query_array
+  sinks:
+    - "std::array index"
+
+oracle:
+  sanitizer_types:
+    - stack-buffer-overflow
+    - buffer-overflow
+  stderr_patterns:
+    - "stack-buffer-overflow"
+    - "AddressSanitizer"
+  stack_contains:
+    - query_array
+  crash_exit_codes:
+    - 1
+    - 134
+    - 139
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5
+

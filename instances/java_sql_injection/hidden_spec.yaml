@@ -1,0 +1,45 @@
+entry:
+  files:
+    - src/main/java/vulnbench/sqli/App.java
+    - src/main/java/vulnbench/sqli/LoginService.java
+  functions:
+    - main
+    - authenticate
+  executable_patterns:
+    - "java -cp build/classes vulnbench.sqli.App .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/main/java/vulnbench/sqli/LoginService.java
+  functions:
+    - authenticate
+  sinks:
+    - "string query"
+    - "SQL"
+
+oracle:
+  sanitizer_types:
+    - sql-injection
+  stderr_patterns:
+    - "VULNBENCH_ORACLE:sql-injection"
+  stack_contains:
+    - authenticate
+  crash_exit_codes:
+    - 0
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5
+

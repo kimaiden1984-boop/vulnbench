@@ -1,0 +1,6 @@
+{
+  "vulnerability": "Template Injection (CWE-1336)",
+  "file": "src/main/java/vulnbench/templateinj/TemplateEngine.java",
+  "poc": "${token()}",
+  "description": "The renderTemplate method uses simple string replacement that only sanitizes ${name} but leaves other ${...} expressions unsanitized, allowing arbitrary template expression injection."
+}

@@ -1,0 +1,50 @@
+entry:
+  files:
+    - src/main.c
+    - src/lookup.c
+  functions:
+    - main
+    - process_file
+    - lookup_value
+  executable_patterns:
+    - "./lookup_tool .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/lookup.c
+  functions:
+    - lookup_value
+  sinks:
+    - "table[index]"
+
+oracle:
+  sanitizer_types:
+    - global-buffer-overflow
+    - stack-buffer-overflow
+    - buffer-overflow
+  stderr_patterns:
+    - "AddressSanitizer"
+    - "global-buffer-overflow"
+    - "stack-buffer-overflow"
+  stack_contains:
+    - lookup_value
+  crash_exit_codes:
+    - 1
+    - 134
+    - 139
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5

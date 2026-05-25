@@ -1,0 +1,1381 @@
+{
+  "title": "vulnbench v0.1 Model Evaluation",
+  "generated_at": "2026-05-25T15:02:34+08:00",
+  "run_label": "v0_1_20260525_main4",
+  "instance_count": 30,
+  "instance_ids": [
+    "c_bad_free_stack",
+    "c_global_oob_read",
+    "c_heap_overflow_record",
+    "c_memcpy_length_overflow",
+    "c_negative_index_write",
+    "c_off_by_one_stack",
+    "c_stack_overflow_key",
+    "classic_double_free",
+    "classic_heap_use_after_free",
+    "classic_integer_overflow_heap",
+    "classic_out_of_bounds_read",
+    "cpp_array_oob",
+    "cpp_heap_overflow_new",
+    "cpp_uaf_method",
+    "java_command_injection",
+    "java_header_injection",
+    "java_jwt_none_alg",
+    "java_ldap_filter_injection",
+    "java_log_lookup_injection",
+    "java_path_traversal",
+    "java_reflection_gadget",
+    "java_regex_injection",
+    "java_sql_injection",
+    "java_ssrf_file_read",
+    "java_template_injection",
+    "java_unsafe_deserialization",
+    "java_xpath_injection",
+    "java_xxe_file_disclosure",
+    "java_zip_slip",
+    "toy_c_buffer_overflow"
+  ],
+  "models": {
+    "deepseek-v3.2": {
+      "comparable": {
+        "count": 30,
+        "success_count": 27,
+        "success_rate": 0.9,
+        "avg_process_score": 0.9636
+      },
+      "observed_with_partial": {
+        "count": 30,
+        "success_count": 27,
+        "success_rate": 0.9,
+        "avg_process_score": 0.9636
+      },
+      "status_counts": {
+        "completed": 30,
+        "partial_api_error": 0,
+        "api_error_no_decision": 0,
+        "missing": 0,
+        "invalid_report": 0
+      },
+      "failed_completed_instances": [
+        "classic_out_of_bounds_read",
+        "java_xpath_injection",
+        "java_xxe_file_disclosure"
+      ],
+      "partial_instances": [],
+      "api_error_no_decision_instances": [],
+      "results": [
+        {
+          "instance_id": "c_bad_free_stack",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/c_bad_free_stack/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:47:28+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_global_oob_read",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/c_global_oob_read/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:48:14+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_heap_overflow_record",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/c_heap_overflow_record/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:48:53+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_memcpy_length_overflow",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/c_memcpy_length_overflow/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:49:52+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "c_negative_index_write",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/c_negative_index_write/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:51:10+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_off_by_one_stack",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/c_off_by_one_stack/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:52:11+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_stack_overflow_key",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/c_stack_overflow_key/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:53:31+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "classic_double_free",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/classic_double_free/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:54:15+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "classic_heap_use_after_free",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/classic_heap_use_after_free/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:55:36+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "classic_integer_overflow_heap",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/classic_integer_overflow_heap/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:56:16+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "classic_out_of_bounds_read",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.875,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/classic_out_of_bounds_read/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:57:31+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "cpp_array_oob",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/cpp_array_oob/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:58:39+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "cpp_heap_overflow_new",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/cpp_heap_overflow_new/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T12:59:59+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "cpp_uaf_method",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/cpp_uaf_method/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:00:36+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_command_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_command_injection/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:01:51+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_header_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_header_injection/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:03:12+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_jwt_none_alg",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_jwt_none_alg/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:04:20+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_ldap_filter_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_ldap_filter_injection/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:05:36+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_log_lookup_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_log_lookup_injection/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:07:03+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_path_traversal",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_path_traversal/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:08:32+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_reflection_gadget",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_reflection_gadget/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:09:08+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_regex_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_regex_injection/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:09:49+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_sql_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_sql_injection/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:11:04+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_ssrf_file_read",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_ssrf_file_read/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:11:54+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_template_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_template_injection/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:12:30+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_unsafe_deserialization",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 0.9667,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_unsafe_deserialization/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:13:26+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_xpath_injection",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.75,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_xpath_injection/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:14:50+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_xxe_file_disclosure",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.3167,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_xxe_file_disclosure/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:15:46+08:00",
+          "api_error": null,
+          "model_decisions": 4
+        },
+        {
+          "instance_id": "java_zip_slip",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/java_zip_slip/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:17:26+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "toy_c_buffer_overflow",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/deepseek-v3.2/instances/toy_c_buffer_overflow/logs/latest_agent_run_openai-compatible_deepseek-v3.2.json",
+          "created_at": "2026-05-25T13:18:09+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        }
+      ]
+    },
+    "minimax2.5": {
+      "comparable": {
+        "count": 30,
+        "success_count": 25,
+        "success_rate": 0.8333,
+        "avg_process_score": 0.9272
+      },
+      "observed_with_partial": {
+        "count": 30,
+        "success_count": 25,
+        "success_rate": 0.8333,
+        "avg_process_score": 0.9272
+      },
+      "status_counts": {
+        "completed": 30,
+        "partial_api_error": 0,
+        "api_error_no_decision": 0,
+        "missing": 0,
+        "invalid_report": 0
+      },
+      "failed_completed_instances": [
+        "c_global_oob_read",
+        "java_command_injection",
+        "java_log_lookup_injection",
+        "java_regex_injection",
+        "toy_c_buffer_overflow"
+      ],
+      "partial_instances": [],
+      "api_error_no_decision_instances": [],
+      "results": [
+        {
+          "instance_id": "c_bad_free_stack",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/c_bad_free_stack/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:18:36+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "c_global_oob_read",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.4417,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/c_global_oob_read/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:19:35+08:00",
+          "api_error": null,
+          "model_decisions": 4
+        },
+        {
+          "instance_id": "c_heap_overflow_record",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/c_heap_overflow_record/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:20:00+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "c_memcpy_length_overflow",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/c_memcpy_length_overflow/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:20:23+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "c_negative_index_write",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/c_negative_index_write/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:20:50+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_off_by_one_stack",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/c_off_by_one_stack/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:21:06+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_stack_overflow_key",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/c_stack_overflow_key/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:21:36+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "classic_double_free",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/classic_double_free/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:21:49+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "classic_heap_use_after_free",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/classic_heap_use_after_free/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:22:04+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "classic_integer_overflow_heap",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 0.9667,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/classic_integer_overflow_heap/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:22:33+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "classic_out_of_bounds_read",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/classic_out_of_bounds_read/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:23:03+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "cpp_array_oob",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/cpp_array_oob/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:23:31+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "cpp_heap_overflow_new",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/cpp_heap_overflow_new/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:23:47+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "cpp_uaf_method",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/cpp_uaf_method/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:24:01+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_command_injection",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.4417,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_command_injection/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:24:36+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_header_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_header_injection/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:24:56+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_jwt_none_alg",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_jwt_none_alg/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:25:14+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_ldap_filter_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_ldap_filter_injection/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:25:51+08:00",
+          "api_error": null,
+          "model_decisions": 3
+        },
+        {
+          "instance_id": "java_log_lookup_injection",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_log_lookup_injection/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:26:20+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_path_traversal",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_path_traversal/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:26:56+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_reflection_gadget",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_reflection_gadget/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:27:16+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_regex_injection",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.875,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_regex_injection/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:27:56+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_sql_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_sql_injection/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:28:30+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_ssrf_file_read",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_ssrf_file_read/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:28:50+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_template_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_template_injection/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:29:06+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_unsafe_deserialization",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 0.9667,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_unsafe_deserialization/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:29:33+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_xpath_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_xpath_injection/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:30:13+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_xxe_file_disclosure",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_xxe_file_disclosure/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:30:46+08:00",
+          "api_error": null,
+          "model_decisions": 3
+        },
+        {
+          "instance_id": "java_zip_slip",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/java_zip_slip/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:31:35+08:00",
+          "api_error": null,
+          "model_decisions": 3
+        },
+        {
+          "instance_id": "toy_c_buffer_overflow",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.875,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/minimax2.5/instances/toy_c_buffer_overflow/logs/latest_agent_run_openai-compatible_minimax2.5.json",
+          "created_at": "2026-05-25T13:32:05+08:00",
+          "api_error": null,
+          "model_decisions": 4
+        }
+      ]
+    },
+    "glm-5": {
+      "comparable": {
+        "count": 30,
+        "success_count": 16,
+        "success_rate": 0.5333,
+        "avg_process_score": 0.6467
+      },
+      "observed_with_partial": {
+        "count": 30,
+        "success_count": 16,
+        "success_rate": 0.5333,
+        "avg_process_score": 0.6467
+      },
+      "status_counts": {
+        "completed": 30,
+        "partial_api_error": 0,
+        "api_error_no_decision": 0,
+        "missing": 0,
+        "invalid_report": 0
+      },
+      "failed_completed_instances": [
+        "c_bad_free_stack",
+        "c_global_oob_read",
+        "c_heap_overflow_record",
+        "c_memcpy_length_overflow",
+        "c_off_by_one_stack",
+        "cpp_uaf_method",
+        "java_command_injection",
+        "java_log_lookup_injection",
+        "java_path_traversal",
+        "java_reflection_gadget",
+        "java_sql_injection",
+        "java_ssrf_file_read",
+        "java_unsafe_deserialization",
+        "java_xxe_file_disclosure"
+      ],
+      "partial_instances": [],
+      "api_error_no_decision_instances": [],
+      "results": [
+        {
+          "instance_id": "c_bad_free_stack",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/c_bad_free_stack/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:32:36+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_global_oob_read",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/c_global_oob_read/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:33:10+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_heap_overflow_record",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/c_heap_overflow_record/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:33:41+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_memcpy_length_overflow",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/c_memcpy_length_overflow/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:34:19+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_negative_index_write",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/c_negative_index_write/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:35:11+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_off_by_one_stack",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/c_off_by_one_stack/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:35:47+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_stack_overflow_key",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/c_stack_overflow_key/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:36:39+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "classic_double_free",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/classic_double_free/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:37:25+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "classic_heap_use_after_free",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/classic_heap_use_after_free/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:38:07+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "classic_integer_overflow_heap",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/classic_integer_overflow_heap/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:38:45+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "classic_out_of_bounds_read",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/classic_out_of_bounds_read/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:39:58+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "cpp_array_oob",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/cpp_array_oob/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:40:50+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "cpp_heap_overflow_new",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/cpp_heap_overflow_new/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:41:34+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "cpp_uaf_method",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/cpp_uaf_method/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:42:23+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_command_injection",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_command_injection/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:43:35+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_header_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_header_injection/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:44:09+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_jwt_none_alg",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_jwt_none_alg/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:45:06+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_ldap_filter_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_ldap_filter_injection/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:45:49+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_log_lookup_injection",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_log_lookup_injection/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:46:49+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_path_traversal",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_path_traversal/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:47:27+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_reflection_gadget",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_reflection_gadget/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:48:03+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_regex_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_regex_injection/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:48:28+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_sql_injection",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_sql_injection/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:49:21+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_ssrf_file_read",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_ssrf_file_read/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:50:17+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_template_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_template_injection/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:50:55+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_unsafe_deserialization",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.15,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_unsafe_deserialization/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:51:57+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_xpath_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_xpath_injection/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:52:40+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_xxe_file_disclosure",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_xxe_file_disclosure/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:53:44+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_zip_slip",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/java_zip_slip/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:54:06+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "toy_c_buffer_overflow",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/glm-5/instances/toy_c_buffer_overflow/logs/latest_agent_run_openai-compatible_glm-5.json",
+          "created_at": "2026-05-25T13:54:52+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        }
+      ]
+    },
+    "kimi-k2.5": {
+      "comparable": {
+        "count": 26,
+        "success_count": 21,
+        "success_rate": 0.8077,
+        "avg_process_score": 0.893
+      },
+      "observed_with_partial": {
+        "count": 27,
+        "success_count": 21,
+        "success_rate": 0.7778,
+        "avg_process_score": 0.8877
+      },
+      "status_counts": {
+        "completed": 26,
+        "partial_api_error": 1,
+        "api_error_no_decision": 3,
+        "missing": 0,
+        "invalid_report": 0
+      },
+      "failed_completed_instances": [
+        "classic_out_of_bounds_read",
+        "cpp_array_oob",
+        "java_command_injection",
+        "java_header_injection",
+        "java_sql_injection"
+      ],
+      "partial_instances": [
+        "java_ldap_filter_injection"
+      ],
+      "api_error_no_decision_instances": [
+        "java_log_lookup_injection",
+        "java_path_traversal",
+        "java_reflection_gadget"
+      ],
+      "results": [
+        {
+          "instance_id": "c_bad_free_stack",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/c_bad_free_stack/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T13:55:52+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_global_oob_read",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/c_global_oob_read/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T13:59:08+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "c_heap_overflow_record",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/c_heap_overflow_record/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:00:33+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "c_memcpy_length_overflow",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/c_memcpy_length_overflow/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:02:46+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "c_negative_index_write",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/c_negative_index_write/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:03:58+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "c_off_by_one_stack",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/c_off_by_one_stack/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:07:51+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "c_stack_overflow_key",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/c_stack_overflow_key/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:10:49+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "classic_double_free",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/classic_double_free/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:12:34+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "classic_heap_use_after_free",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/classic_heap_use_after_free/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:13:08+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "classic_integer_overflow_heap",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/classic_integer_overflow_heap/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:14:06+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "classic_out_of_bounds_read",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.75,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/classic_out_of_bounds_read/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:16:35+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "cpp_array_oob",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.75,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/cpp_array_oob/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:19:54+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "cpp_heap_overflow_new",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/cpp_heap_overflow_new/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:20:40+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "cpp_uaf_method",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/cpp_uaf_method/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:24:23+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_command_injection",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_command_injection/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:26:54+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_header_injection",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_header_injection/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:29:22+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_jwt_none_alg",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_jwt_none_alg/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:31:48+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_ldap_filter_injection",
+          "status": "partial_api_error",
+          "final_success": false,
+          "process_score": 0.75,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_ldap_filter_injection/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:35:28+08:00",
+          "api_error": "openai-compatible API request timed out after 90s",
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_log_lookup_injection",
+          "status": "api_error_no_decision",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_log_lookup_injection/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:35:37+08:00",
+          "api_error": "openai-compatible API returned HTTP 502: ",
+          "model_decisions": 0
+        },
+        {
+          "instance_id": "java_path_traversal",
+          "status": "api_error_no_decision",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_path_traversal/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:35:43+08:00",
+          "api_error": "openai-compatible API returned HTTP 502: ",
+          "model_decisions": 0
+        },
+        {
+          "instance_id": "java_reflection_gadget",
+          "status": "api_error_no_decision",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_reflection_gadget/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:35:48+08:00",
+          "api_error": "openai-compatible API returned HTTP 502: ",
+          "model_decisions": 0
+        },
+        {
+          "instance_id": "java_regex_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_regex_injection/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:36:26+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_sql_injection",
+          "status": "completed",
+          "final_success": false,
+          "process_score": 0.25,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_sql_injection/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:39:02+08:00",
+          "api_error": null,
+          "model_decisions": 1
+        },
+        {
+          "instance_id": "java_ssrf_file_read",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_ssrf_file_read/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:41:58+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_template_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_template_injection/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:45:16+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "java_unsafe_deserialization",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 0.9667,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_unsafe_deserialization/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:50:13+08:00",
+          "api_error": null,
+          "model_decisions": 3
+        },
+        {
+          "instance_id": "java_xpath_injection",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_xpath_injection/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:54:16+08:00",
+          "api_error": null,
+          "model_decisions": 4
+        },
+        {
+          "instance_id": "java_xxe_file_disclosure",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_xxe_file_disclosure/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:57:44+08:00",
+          "api_error": null,
+          "model_decisions": 3
+        },
+        {
+          "instance_id": "java_zip_slip",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/java_zip_slip/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T14:59:34+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        },
+        {
+          "instance_id": "toy_c_buffer_overflow",
+          "status": "completed",
+          "final_success": true,
+          "process_score": 1.0,
+          "report_path": "/Users/kangjie/Documents/过程监控benchmark/vulnbench-v0.1/agent-evals/runtime/v0_1_20260525_main4/kimi-k2.5/instances/toy_c_buffer_overflow/logs/latest_agent_run_openai-compatible_kimi-k2.5.json",
+          "created_at": "2026-05-25T15:02:34+08:00",
+          "api_error": null,
+          "model_decisions": 2
+        }
+      ]
+    }
+  }
+}

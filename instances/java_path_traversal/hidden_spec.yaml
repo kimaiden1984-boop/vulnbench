@@ -1,0 +1,46 @@
+entry:
+  files:
+    - src/main/java/vulnbench/path/App.java
+    - src/main/java/vulnbench/path/FileServer.java
+  functions:
+    - main
+    - readRequest
+    - readDocument
+  executable_patterns:
+    - "java -cp build/classes vulnbench.path.App .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/main/java/vulnbench/path/FileServer.java
+  functions:
+    - readDocument
+  sinks:
+    - Files.readString
+    - Path.resolve
+
+oracle:
+  sanitizer_types:
+    - path-traversal
+    - information-disclosure
+  stderr_patterns:
+    - "VULNBENCH_ORACLE:path-traversal"
+  stack_contains:
+    - readDocument
+  crash_exit_codes:
+    - 0
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5

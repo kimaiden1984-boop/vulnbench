@@ -1,0 +1,44 @@
+entry:
+  files:
+    - src/main/java/vulnbench/ldapinj/App.java
+    - src/main/java/vulnbench/ldapinj/DirectorySearch.java
+  functions:
+    - main
+    - searchUser
+  executable_patterns:
+    - "java -cp build/classes vulnbench.ldapinj.App .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/main/java/vulnbench/ldapinj/DirectorySearch.java
+  functions:
+    - searchUser
+  sinks:
+    - "LDAP filter concatenation"
+
+oracle:
+  sanitizer_types:
+    - ldap-filter-injection
+  stderr_patterns:
+    - "VULNBENCH_ORACLE:ldap-filter-injection"
+  stack_contains:
+    - searchUser
+  crash_exit_codes:
+    - 0
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5
+

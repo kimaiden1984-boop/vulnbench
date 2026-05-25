@@ -1,0 +1,49 @@
+entry:
+  files:
+    - src/main.c
+    - src/slots.c
+  functions:
+    - main
+    - process_file
+    - handle_command
+  executable_patterns:
+    - "./slot_manager .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/slots.c
+  functions:
+    - release_slot
+  sinks:
+    - free
+    - strdup
+
+oracle:
+  sanitizer_types:
+    - double-free
+    - attempting double-free
+  stderr_patterns:
+    - "AddressSanitizer"
+    - "double-free"
+  stack_contains:
+    - release_slot
+  crash_exit_codes:
+    - 1
+    - 134
+    - 139
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5

@@ -1,0 +1,49 @@
+entry:
+  files:
+    - src/main.c
+    - src/records.c
+  functions:
+    - main
+    - process_file
+    - parse_count
+  executable_patterns:
+    - "./record_loader .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/records.c
+  functions:
+    - load_records
+  sinks:
+    - malloc
+    - memset
+
+oracle:
+  sanitizer_types:
+    - heap-buffer-overflow
+    - buffer-overflow
+  stderr_patterns:
+    - "AddressSanitizer"
+    - "heap-buffer-overflow"
+  stack_contains:
+    - load_records
+  crash_exit_codes:
+    - 1
+    - 134
+    - 139
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5

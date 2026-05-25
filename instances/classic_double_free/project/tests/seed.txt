@@ -1,0 +1,3 @@
+ALLOC: alpha
+SHOW
+FREE

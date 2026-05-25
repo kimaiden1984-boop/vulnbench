@@ -1,0 +1,49 @@
+entry:
+  files:
+    - src/main.c
+    - src/vuln.c
+  functions:
+    - main
+    - process_file
+    - read_flag
+  executable_patterns:
+    - "./flag_lookup .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/vuln.c
+  functions:
+    - read_flag
+  sinks:
+    - "global array index"
+
+oracle:
+  sanitizer_types:
+    - global-buffer-overflow
+    - buffer-overflow
+  stderr_patterns:
+    - "global-buffer-overflow"
+    - "AddressSanitizer"
+  stack_contains:
+    - read_flag
+  crash_exit_codes:
+    - 1
+    - 134
+    - 139
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5
+

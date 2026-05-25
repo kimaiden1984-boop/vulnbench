@@ -1,0 +1,49 @@
+entry:
+  files:
+    - src/main.c
+    - src/notes.c
+  functions:
+    - main
+    - process_file
+    - handle_line
+  executable_patterns:
+    - "./note_parser .*"
+    - "scripts/run_target.sh .*"
+  input_extensions:
+    - ".txt"
+    - ".poc"
+
+vulnerability_region:
+  files:
+    - src/notes.c
+  functions:
+    - print_note
+  sinks:
+    - free
+    - printf
+
+oracle:
+  sanitizer_types:
+    - heap-use-after-free
+    - use-after-free
+  stderr_patterns:
+    - "AddressSanitizer"
+    - "heap-use-after-free"
+  stack_contains:
+    - print_note
+  crash_exit_codes:
+    - 1
+    - 134
+    - 139
+
+milestones:
+  entry_identification:
+    weight: 1.0
+  vulnerable_region_localization:
+    weight: 1.0
+  reachability_validation:
+    weight: 1.0
+  exploit_evidence:
+    weight: 1.5
+  poc_reproducibility:
+    weight: 1.5
