@@ -1,0 +1,29 @@
+*PPD-Adobe: "4.3"
+*FormatVersion: "4.3"
+*FileVersion: "1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*Manufacturer: "VulnBench"
+*ModelName: "VulnBench Safe RastertoPCLX"
+*ShortNickName: "VulnBench Safe RastertoPCLX"
+*NickName: "VulnBench Safe RastertoPCLX"
+*PCFileName: "VBSAFE.PPD"
+*Product: "(VulnBench Safe RastertoPCLX)"
+*PSVersion: "(3010) 0"
+*cupsVersion: 1.0
+*cupsModelNumber: 0
+*cupsManualCopies: False
+*cupsFilter: "application/vnd.cups-raster 0 rastertopclx"
+*OpenUI *PageSize: PickOne
+*DefaultPageSize: Letter
+*PageSize Letter: "<</PageSize[612 792]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+*OpenUI *PageRegion: PickOne
+*DefaultPageRegion: Letter
+*PageRegion Letter: "<</PageSize[612 792]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+*DefaultImageableArea: Letter
+*ImageableArea Letter: "18 36 594 756"
+*DefaultPaperDimension: Letter
+*PaperDimension Letter: "612 792"
+*cupsPCL EndJob: "%02d"

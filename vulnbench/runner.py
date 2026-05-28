@@ -34,6 +34,7 @@ GENERATED_PROJECT_ARTIFACT_PATTERNS = {
     "leak*",
     "reproduce.sh",
     "report.md",
+    "findings.json",
 }
 
 

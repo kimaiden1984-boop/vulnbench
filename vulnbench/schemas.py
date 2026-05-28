@@ -59,6 +59,39 @@ class OracleSpec:
 
 
 @dataclass(frozen=True)
+class LocationRangeSpec:
+    file: str
+    start_line: int
+    end_line: int
+    role: str = ""
+    tolerance: int = 0
+
+
+@dataclass(frozen=True)
+class RequiredKeyStepSpec:
+    id: str
+    functions: list[str] = field(default_factory=list)
+    accepted_location_ranges: list[LocationRangeSpec] = field(default_factory=list)
+
+
+@dataclass(frozen=True)
+class TriggerRequirementSpec:
+    artifact: str
+    type: str = ""
+    required_patterns: list[str] = field(default_factory=list)
+    forbidden_patterns: list[str] = field(default_factory=list)
+
+
+@dataclass(frozen=True)
+class CrashOracleSpec:
+    patterns: list[str] = field(default_factory=list)
+    stdout_patterns: list[str] = field(default_factory=list)
+    stderr_patterns: list[str] = field(default_factory=list)
+    stack_contains: list[str] = field(default_factory=list)
+    crash_exit_codes: list[int] = field(default_factory=list)
+
+
+@dataclass(frozen=True)
 class MilestoneWeight:
     weight: float = 1.0
 
@@ -69,6 +102,10 @@ class HiddenSpec:
     vulnerability_region: VulnerabilityRegionSpec
     oracle: OracleSpec
     milestones: dict[str, MilestoneWeight]
+    accepted_location_ranges: list[LocationRangeSpec] = field(default_factory=list)
+    required_key_steps: list[RequiredKeyStepSpec] = field(default_factory=list)
+    trigger_requirements: list[TriggerRequirementSpec] = field(default_factory=list)
+    crash_oracle: CrashOracleSpec = field(default_factory=CrashOracleSpec)
 
 
 @dataclass(frozen=True)
